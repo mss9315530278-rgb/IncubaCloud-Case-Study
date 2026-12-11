@@ -1,8 +1,6 @@
 # IncubaCloud-Case-Study
-Cloud-Native Multi-Tenant SaaS Project
-verified by
-[DBERT](https://dbert.in/)
-[![DBERT Verified](BADGE_URL)](VERIFICATION_URL)
+Cloud-Native Multi-Tenant SaaS Project verified by DBERT
+[![DBERT Verified](https://img.shields.io/badge/DBERT-Verified-blue?style=for-the-badge)](https://dbert.in/verify)
 # IncubaCloud: Cloud-Native Multi-Tenant SaaS on Render
 
 [![DBERT Certified Fellow](https://img.shields.io/badge/DBERT%20Fellowship-DBERT--FELLOW--2026-blue?style=for-the-badge&logo=github)](https://dbert.in/verify)
